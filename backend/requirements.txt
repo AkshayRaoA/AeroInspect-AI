@@ -1,0 +1,11 @@
+﻿fastapi
+uvicorn
+sqlmodel
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+python-multipart
+redis
+reportlab
+Pillow
+ultralytics==8.4.187

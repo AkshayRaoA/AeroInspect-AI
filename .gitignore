@@ -1,0 +1,65 @@
+# Python
+backend/uploads/
+backend/.env
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.sqlite3
+
+# Frontend
+node_modules/
+.next/
+
+# Generated inspection files
+uploads/
+outputs/
+# AeroInspect local artifacts and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.bak
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Local training data and artifacts
+ai/artifacts/
+ai/datasets/
+ai/runs/
+*.pt
+*.onnx
+
+# Private inspection data
+backend/uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary development files
+integration_context.txt
+AeroInspect_Test_Report.pdf
+
+
+# Generated training output
+/runs/
+*.zip
+*.log
+
